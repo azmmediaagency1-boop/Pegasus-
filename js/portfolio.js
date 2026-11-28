@@ -71,4 +71,3 @@ const prog=$("#prog");addEventListener("scroll",()=>{const h=document.documentEl
 /* reveal section titles */
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
 $$("section>h2").forEach(e=>io.observe(e));
-
