@@ -94,4 +94,3 @@ drift($("#siteshow"),$("#swtrack"),.6,false);
 const sc=$("#showcase");
 if(sc){sc.querySelectorAll(".sr").forEach(r=>{const w=document.createElement("div");r.parentNode.insertBefore(w,r);w.appendChild(r);drift(w,r,.5,r.classList.contains("rev"))})}
 })();
-
