@@ -1,5 +1,7 @@
 // بيانات الصور: مسارات ملفات مجلد assets
 const IM={
+ "almasri": "assets/l_almasri.webp",
+ "phaedra": "assets/l_phaedra.webp",
  "blk": "assets/l_blk.webp",
  "lj": "assets/l_lj.webp",
  "fw": "assets/l_fw.webp",
